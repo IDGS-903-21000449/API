@@ -1,0 +1,6 @@
+@PJAPI1003_HostAddress = http://localhost:5227
+
+GET {{PJAPI1003_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

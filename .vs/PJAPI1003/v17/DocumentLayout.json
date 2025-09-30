@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|c:\\users\\luisg\\onedrive\\documentos\\dario\\pjapi1003\\pjapi1003\\data\\clscatempleadosdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|solutionrelative:pjapi1003\\data\\clscatempleadosdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|c:\\users\\luisg\\onedrive\\documentos\\dario\\pjapi1003\\pjapi1003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|solutionrelative:pjapi1003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|c:\\users\\luisg\\onedrive\\documentos\\dario\\pjapi1003\\pjapi1003\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|solutionrelative:pjapi1003\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|c:\\users\\luisg\\onedrive\\documentos\\dario\\pjapi1003\\pjapi1003\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|solutionrelative:pjapi1003\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|c:\\users\\luisg\\onedrive\\documentos\\dario\\pjapi1003\\pjapi1003\\models\\catempleado\\clscatempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B1BACE-0E65-4A72-B70C-9E5EAD11579A}|PJAPI1003\\PJAPI1003.csproj|solutionrelative:pjapi1003\\models\\catempleado\\clscatempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 101,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "PJAPI1003\\Controllers\\EmpleadoController.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "PJAPI1003\\Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:47:51.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Program.cs",
+              "RelativeDocumentMoniker": "PJAPI1003\\Program.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Program.cs",
+              "RelativeToolTip": "PJAPI1003\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:39:43.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsCatEmpleadosData.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Data\\clsCatEmpleadosData.cs",
+              "RelativeDocumentMoniker": "PJAPI1003\\Data\\clsCatEmpleadosData.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Data\\clsCatEmpleadosData.cs",
+              "RelativeToolTip": "PJAPI1003\\Data\\clsCatEmpleadosData.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAApwDIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:54:01.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\appsettings.json",
+              "RelativeDocumentMoniker": "PJAPI1003\\appsettings.json",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\appsettings.json",
+              "RelativeToolTip": "PJAPI1003\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T14:48:16.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsCatEmpleado.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Models\\catEmpleado\\clsCatEmpleado.cs",
+              "RelativeDocumentMoniker": "PJAPI1003\\Models\\catEmpleado\\clsCatEmpleado.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Dario\\PJAPI1003\\PJAPI1003\\Models\\catEmpleado\\clsCatEmpleado.cs",
+              "RelativeToolTip": "PJAPI1003\\Models\\catEmpleado\\clsCatEmpleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:45:21.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
